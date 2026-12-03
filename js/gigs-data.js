@@ -10,6 +10,16 @@ var GIGS = [
     ]
   },
   {
+    date: "2026-12-11",
+    event: "Cosmic Fantasy 3",
+    venue: "文藝Barつづら",
+    time: "18:00 - 23:00",
+    artists: [
+      { role: "DJ", names: "HARUKAS / meweta / tomad / あるか / 〜離 / ଳ?" },
+      { role: "VJ", names: "Kei Masumoto" }
+    ]
+  },
+  {
     date: "2026-12-10",
     event: "CARESS i",
     isCaress: true,
