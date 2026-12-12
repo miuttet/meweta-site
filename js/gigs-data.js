@@ -1,7 +1,7 @@
 var GIGS = [
-  { date: "2027-02-23", event: "TBA", venue: "", isTBA: true },
+  { date: "2027-02-23", event: "TBA", venue: "KYOTO", isTBA: true },
   { date: "2027-02-19", event: "TBA", venue: "", isTBA: true },
-  { date: "2027-02-11", event: "TBA", venue: "", isTBA: true },
+  { date: "2027-02-11", event: "TBA", isCaress: true, venue: "", isTBA: true },
   {
     date: "2027-02-06",
     event: "What's the...",
@@ -13,9 +13,9 @@ var GIGS = [
     ]
   },
   { date: "2027-02-05", event: "TBA", venue: "", isTBA: true },
-  { date: "2027-01-22", event: "TBA", venue: "", isTBA: true },
+  { date: "2027-01-22", event: "TBA", isCaress: true, venue: "NAGOYA", isTBA: true },
   { date: "2027-01-16", event: "TBA", venue: "", isTBA: true },
-  { date: "2027-01-09", event: "TBA", venue: "", isTBA: true },
+  { date: "2027-01-09", event: "TBA", venue: "MATSUMOTO", isTBA: true },
   { date: "2026-12-27", event: "TBA", venue: "", isTBA: true },
   {
     date: "2026-12-11",
