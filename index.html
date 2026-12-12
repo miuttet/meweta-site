@@ -102,7 +102,7 @@
         li.innerHTML =
           '<div class="gig-body">' +
             '<div class="gig-info">' +
-              '<span class="gig-event">' + gig.event + '</span>' +
+              '<span class="gig-event' + (gig.isTBA ? ' gig-tba' : '') + '">' + gig.event + '</span>' +
               '<span class="gig-venue">' + gig.venue + '</span>' +
             '</div>' +
             '<span class="gig-date">' + gig.date.replace(/-/g, '.') + '</span>' +

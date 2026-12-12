@@ -211,6 +211,10 @@ main {
   font-weight: 400;
 }
 
+.gig-tba {
+  color: var(--muted);
+}
+
 .gig-venue {
   font-size: 12px;
   color: var(--muted);
