@@ -1,4 +1,5 @@
 var GIGS = [
+  { date: "2027-03-06", event: "TBA", isSand: true, venue: "", isTBA: true },
   { date: "2027-02-23", event: "TBA", venue: "KYOTO", isTBA: true },
   { date: "2027-02-19", event: "TBA", venue: "", isTBA: true },
   { date: "2027-02-11", event: "TBA", isCaress: true, venue: "", isTBA: true },
