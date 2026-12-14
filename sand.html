@@ -62,7 +62,7 @@
       </div>
 
       <div class="event-flyer">
-        <img src="images/sand-20261030.jpeg" alt="sand flyer">
+        <img src="images/sand-20261030.webp" alt="sand flyer" loading="lazy" width="960" height="1200">
       </div>
 
       <div class="event-body">
@@ -101,7 +101,7 @@
       </div>
 
       <div class="event-flyer">
-        <img src="images/sand-20260627.jpeg" alt="sand flyer">
+        <img src="images/sand-20260627.webp" alt="sand flyer" loading="lazy" width="900" height="1200">
       </div>
 
       <div class="event-body">
@@ -177,6 +177,9 @@
           var img = document.createElement('img');
           img.src = imgEl.getAttribute('src');
           img.alt = imgEl.getAttribute('alt') || '';
+          img.loading = 'lazy';
+          img.width = imgEl.getAttribute('width');
+          img.height = imgEl.getAttribute('height');
           card.appendChild(img);
         } else {
           var label = document.createElement('div');
