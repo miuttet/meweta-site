@@ -1,7 +1,7 @@
 (function() {
 
   // ── D. ページフェードイン + 要素スライドダウン ──────────────
-  window.addEventListener('load', function() {
+  document.addEventListener('DOMContentLoaded', function() {
     // ページ全体フェードイン
     document.documentElement.style.opacity = '1';
 

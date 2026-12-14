@@ -23,6 +23,12 @@ html, body {
 html {
   opacity: 0;
   transition: opacity 0.5s ease;
+  /* 保険: JSが落ちた/読み込めなかった場合でも必ず表示する */
+  animation: failsafeReveal 0.5s ease 12s forwards;
+}
+
+@keyframes failsafeReveal {
+  to { opacity: 1; }
 }
 
 /* Slide-in animation */
@@ -39,6 +45,11 @@ html {
 
 .anim-slide {
   opacity: 0;
+}
+
+/* 同じ保険。is-visible が付いた要素は対象外なので通常時は発火しない */
+.anim-slide:not(.is-visible) {
+  animation: failsafeReveal 0.5s ease 12s forwards;
 }
 
 .anim-slide.is-visible {
