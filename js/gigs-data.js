@@ -350,6 +350,11 @@ var GIGS = [
     ]
   },
   {
+    date: "2026-07-18",
+    event: "secret",
+    venue: "Somewhere in Shibuya"
+  },
+  {
     date: "2026-07-17",
     event: "Dance, Forever",
     venue: "clubasia",
