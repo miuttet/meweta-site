@@ -17,7 +17,15 @@ var GIGS = [
   { date: "2027-01-22", event: "TBA", isCaress: true, venue: "NAGOYA", isTBA: true },
   { date: "2027-01-16", event: "TBA", venue: "", isTBA: true },
   { date: "2027-01-09", event: "TBA", venue: "MATSUMOTO", isTBA: true },
-  { date: "2026-12-27", event: "TBA", venue: "", isTBA: true },
+  {
+    date: "2026-12-27",
+    event: "Y.E.P",
+    venue: "LIVEHAUS Shimokitazawa",
+    time: "OPEN / START 23:30",
+    artists: [
+      { role: "DJ", names: "anolis×meweta / DUCK / fvku(漂流音楽) / HALU(Tribal Connection) / rryu / Zeqoo" }
+    ]
+  },
   {
     date: "2026-12-11",
     event: "Cosmic Fantasy 3",
