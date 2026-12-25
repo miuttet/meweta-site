@@ -256,8 +256,7 @@ var GIGS = [
     venue: "LIVEHAUS Shimokitazawa",
     time: "OPEN 23:30 / CLOSE 05:00",
     artists: [
-      { role: "live", names: "arow (CCC/morph) / Iriyama(薬膳 BAR SAKAE) / mad" },
-      { role: "DJ", names: "meweta" }
+      { role: "DJ", names: "arow (CCC/morph) / Iriyama(薬膳 BAR SAKAE) / mad / meweta" }
     ]
   },
   {
@@ -950,8 +949,8 @@ var GIGS = [
     venue: "幡ヶ谷FORESTLIMIT",
     time: "OPEN 19:00",
     artists: [
-      { role: "live", names: "〜離 / 蜂的男(from Pasocom Music Club) / audiostoker0720 / 今すぐキス美" },
-      { role: "DJ", names: "meweta" }
+      { role: "live", names: "〜離" },
+      { role: "DJ", names: "蜂的男(from Pasocom Music Club) / audiostoker0720 / 今すぐキス美 / meweta" }
     ]
   },
   {
