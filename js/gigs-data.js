@@ -25,13 +25,14 @@ var GIGS = [
     ]
   },
   { date: "2027-01-09", event: "TBA", venue: "MATSUMOTO", isTBA: true },
+  { date: "2026-12-31", event: "TBA", venue: "", isTBA: true },
   {
     date: "2026-12-27",
     event: "Y.E.P",
     venue: "LIVEHAUS Shimokitazawa",
     time: "OPEN / START 23:30",
     artists: [
-      { role: "DJ", names: "anolis×meweta / DUCK / fvku(漂流音楽) / HALU(Tribal Connection) / rryu / Zeqoo" }
+      { role: "DJ", names: "anolis × meweta / DUCK / fvku(漂流音楽) / HALU(Tribal Connection) / rryu / Zeqoo" }
     ]
   },
   {
@@ -63,7 +64,7 @@ var GIGS = [
     time: "19:00 - 23:30",
     artists: [
       { role: "live", names: "Karavi Roushi / djmerrychristmas" },
-      { role: "DJ", names: "〜離 / chifu / meweta / Boys don't cry（DJ melody×DJ Slowlife）" }
+      { role: "DJ", names: "〜離 / chifu / meweta / Boys don't cry（DJ melody × DJ Slowlife）" }
     ]
   },
   {
@@ -226,7 +227,7 @@ var GIGS = [
     venue: "LIVEHAUS Shimokitazawa",
     time: "OPEN 23:30",
     artists: [
-      { role: "DJ", names: "illequal / 坂田律子 / 〜離 / 春麗 / meweta / Imkaka / neneeedy×RANNA / ohichaaan" }
+      { role: "DJ", names: "illequal / 坂田律子 / 〜離 / 春麗 / meweta / Imkaka / neneeedy × RANNA / ohichaaan" }
     ]
   },
   {
@@ -255,7 +256,8 @@ var GIGS = [
     venue: "LIVEHAUS Shimokitazawa",
     time: "OPEN 23:30 / CLOSE 05:00",
     artists: [
-      { role: "live", names: "arow (CCC/morph) / Iriyama(薬膳 BAR SAKAE) / mad / meweta" }
+      { role: "live", names: "arow (CCC/morph) / Iriyama(薬膳 BAR SAKAE) / mad" },
+      { role: "DJ", names: "meweta" }
     ]
   },
   {
@@ -463,7 +465,7 @@ var GIGS = [
     time: "OPEN 23:00",
     artists: [
       { role: "live", names: "CVN / mosho / Pu$h! / Style 5." },
-      { role: "DJ", names: "meweta×NordOst / Imkaka / kiminosei / linterconnect / !ssA" }
+      { role: "DJ", names: "meweta × NordOst / Imkaka / kiminosei / linterconnect / !ssA" }
     ]
   },
   {
@@ -484,7 +486,7 @@ var GIGS = [
     time: "OPEN 18:00 / CLOSE 23:00",
     artists: [
       { role: "live", names: "OKBOY / Karavi Roushi / Lilhana / P'ortable room™︎ / Lilly club / Sumi" },
-      { role: "DJ", names: "iga / Liesbet / meweta / NOWBU / Tasuku Kodaira / Not Sports! (morningeek×lil peace)" }
+      { role: "DJ", names: "iga / Liesbet / meweta / NOWBU / Tasuku Kodaira / Not Sports! (morningeek × lil peace)" }
     ]
   },
   {
@@ -541,7 +543,7 @@ var GIGS = [
     venue: "猫奈落",
     time: "18:00 - 23:00",
     artists: [
-      { role: "DJ", names: "atri / anolis / in the pool / meweta / 叡智の書 / 水母娘娘×curelica OS" }
+      { role: "DJ", names: "atri / anolis / in the pool / meweta / 叡智の書 / 水母娘娘 × curelica OS" }
     ]
   },
   {
@@ -737,7 +739,7 @@ var GIGS = [
     artists: [
       { role: "release live", names: "agul" },
       { role: "live", names: "Ash Won / iga / Xamd / in-mark / CALLMEJEI / Child Plate Peops" },
-      { role: "DJ", names: "Gen Yamada / カゲヤマ / ユウゾウ / KENMA / lil peace / 超越×0xygen / meweta / tragicriver" }
+      { role: "DJ", names: "Gen Yamada / カゲヤマ / ユウゾウ / KENMA / lil peace / 超越 × 0xygen / meweta / tragicriver" }
     ]
   },
   {
@@ -774,7 +776,7 @@ var GIGS = [
     venue: "theater guild 代官山",
     time: "OPEN 17:00 / CLOSE 05:00",
     artists: [
-      { role: "live", names: "DjuBumba×超越 / KAIRUI / Telematic Visions" },
+      { role: "live", names: "DjuBumba × 超越 / KAIRUI / Telematic Visions" },
       { role: "DJ", names: "芥川 / 〜離 / anolis / dj woahhaus / Lee / nano odorine / Navi FlashBackAtmosphere / meweta / Ryota Nakamura / noryo / @cfnslptu" },
       { role: "VJ", names: "avys / O.G.I / 葉山" }
     ]
@@ -948,7 +950,8 @@ var GIGS = [
     venue: "幡ヶ谷FORESTLIMIT",
     time: "OPEN 19:00",
     artists: [
-      { role: "live", names: "〜離 / 蜂的男(from Pasocom Music Club) / audiostoker0720 / 今すぐキス美 / meweta" }
+      { role: "live", names: "〜離 / 蜂的男(from Pasocom Music Club) / audiostoker0720 / 今すぐキス美" },
+      { role: "DJ", names: "meweta" }
     ]
   },
   {
@@ -969,7 +972,7 @@ var GIGS = [
     venue: "saloon",
     time: "OPEN 23:00",
     artists: [
-      { role: "act", names: "Big Animal Theory / DjuBumba / DubGuy (Uh-U!) / moge! / RYUSEI / 多様な価値観 / meweta×Reo" }
+      { role: "act", names: "Big Animal Theory / DjuBumba / DubGuy (Uh-U!) / moge! / RYUSEI / 多様な価値観 / meweta × Reo" }
     ]
   },
   {
@@ -1061,7 +1064,7 @@ var GIGS = [
     artists: [
       { role: "DJ", names: "divine oracle / 量子もつれ / 超越 / 津田" },
       { role: "live", names: "meweta / Ni(A/V set) / 倫瑠 / uami / montyaxn" },
-      { role: "VJ", names: "Ni×米田" }
+      { role: "VJ", names: "Ni × 米田" }
     ]
   },
   {
@@ -1111,7 +1114,7 @@ var GIGS = [
     venue: "幡ヶ谷FORESTLIMIT",
     time: "OPEN 18:00",
     artists: [
-      { role: "act", names: "#jesusclub / 高速音楽隊勇クルー / Laces b2b Merdeze b2b Velatix (Loner Online) / Pomaera / SPRAYBOX (DJ SET) / tomodachi100 / WADEWATTS（kegøn×文明）" }
+      { role: "act", names: "#jesusclub / 高速音楽隊勇クルー / Laces b2b Merdeze b2b Velatix (Loner Online) / Pomaera / SPRAYBOX (DJ SET) / tomodachi100 / WADEWATTS（kegøn × 文明）" }
     ]
   },
   {
@@ -1121,7 +1124,7 @@ var GIGS = [
     venue: "幡ヶ谷FORESTLIMIT",
     time: "OPEN 23:00 / CLOSE 05:00",
     artists: [
-      { role: "DJ", names: "BASiRiNO / dj soul / Prarn / suwakazuya / Veronica(QiA×ケニアの宴) / もふもふパニック / meweta" },
+      { role: "DJ", names: "BASiRiNO / dj soul / Prarn / suwakazuya / Veronica(QiA × ケニアの宴) / もふもふパニック / meweta" },
       { role: "VJ", names: "Ni" }
     ]
   },
@@ -1254,7 +1257,7 @@ var GIGS = [
     venue: "PlasticTheater",
     time: "17:00 - 22:00",
     artists: [
-      { role: "act", names: "yoyou / yuzuha / brain node / DREAM FIGHT CLUB (meweta vs 夏至) / mostin fantasy / ｎｏｎｏｋａ / もふもふパニック×東雲" }
+      { role: "act", names: "yoyou / yuzuha / brain node / DREAM FIGHT CLUB (meweta vs 夏至) / mostin fantasy / ｎｏｎｏｋａ / もふもふパニック × 東雲" }
     ]
   },
   {
