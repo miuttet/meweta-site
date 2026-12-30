@@ -297,7 +297,7 @@ main {
 .unit-image {
   display: block;
   width: 100%;
-  max-width: 320px;
+  max-width: 160px;
   height: auto;
   margin-bottom: 32px;
 }
