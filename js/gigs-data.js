@@ -14,7 +14,16 @@ var GIGS = [
     ]
   },
   { date: "2027-02-05", event: "TBA", venue: "", isTBA: true },
-  { date: "2027-01-22", event: "TBA", isCaress: true, venue: "NAGOYA", isTBA: true },
+  {
+    date: "2027-01-22",
+    event: "CARESS NAGOYA",
+    isCaress: true,
+    venue: "薬膳Bar SAKAE",
+    time: "OPEN 22:00",
+    artists: [
+      { role: "DJ", names: "g E! / impéd ance (meweta+naco gotoh) / yusuke uchida / 宇宙チンチラ / 津田 / 〜離" }
+    ]
+  },
   {
     date: "2027-01-16",
     event: "Play to Play",
