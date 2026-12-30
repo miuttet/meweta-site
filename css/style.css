@@ -458,7 +458,7 @@ main {
 }
 
 .gig-details.is-open {
-  max-height: 400px;
+  max-height: 800px;
   opacity: 1;
 }
 
@@ -489,33 +489,46 @@ main {
   margin-bottom: 2px;
 }
 
+.gig-body:has(.gig-toggle) {
+  position: relative;
+}
+
+.gig-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
 .gig-toggle {
   background: none;
   border: none;
   cursor: pointer;
   padding: 0;
   font-family: inherit;
-  font-size: 11px;
+  font-size: 14px;
+  line-height: 1.5;
   color: var(--muted);
-  letter-spacing: 0.04em;
-  margin-top: 8px;
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
 }
 
-.gig-toggle:hover {
+.gig-toggle::before {
+  content: "+";
+}
+
+.gig-toggle.is-open::before {
+  content: "−";
+}
+
+/* 行全体を押せるようにする */
+.gig-toggle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.gig-body:hover .gig-toggle {
   color: var(--text);
-}
-
-.gig-toggle-icon {
-  display: inline-block;
-  transition: transform 0.25s ease;
-  line-height: 1;
-}
-
-.gig-toggle.is-open .gig-toggle-icon {
-  transform: rotate(180deg);
 }
 
 

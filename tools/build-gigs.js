@@ -39,6 +39,12 @@ const isFuture = g => {
 // ── 1行分のマークアップ ──────────────────────────
 function row(gig, withDetails) {
   const tba = gig.isTBA ? ' gig-tba' : '';
+  const hasDetails = withDetails && (gig.time || (gig.artists && gig.artists.length > 0));
+  // 開閉ボタンは「+」だけ。CSSで .gig-body 全体を押せるようにしている
+  const date = `<span class="gig-date">${esc(gig.date.replace(/-/g, '.'))}</span>`;
+  const side = hasDetails
+    ? `<div class="gig-side">${date}<button class="gig-toggle" aria-expanded="false" aria-label="${esc(gig.event)} details"></button></div>`
+    : date;
   let html =
     `      <li class="gig-item no-flyer anim-slide" data-date="${esc(gig.date)}">\n` +
     `        <div class="gig-body">\n` +
@@ -46,10 +52,9 @@ function row(gig, withDetails) {
     `            <span class="gig-event${tba}">${esc(gig.event)}</span>\n` +
     `            <span class="gig-venue">${esc(gig.venue)}</span>\n` +
     `          </div>\n` +
-    `          <span class="gig-date">${esc(gig.date.replace(/-/g, '.'))}</span>\n` +
+    `          ${side}\n` +
     `        </div>\n`;
 
-  const hasDetails = withDetails && (gig.time || (gig.artists && gig.artists.length > 0));
   if (hasDetails) {
     let inner = '';
     if (gig.time) inner += `<div class="gig-time">${esc(gig.time)}</div>`;
@@ -59,7 +64,6 @@ function row(gig, withDetails) {
       });
     }
     html +=
-      `        <button class="gig-toggle" aria-expanded="false">details <span class="gig-toggle-icon">▾</span></button>\n` +
       `        <div class="gig-details"><div class="gig-details-inner">${inner}</div></div>\n`;
   }
 
