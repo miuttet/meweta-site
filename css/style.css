@@ -294,6 +294,14 @@ main {
   margin-bottom: 0;
 }
 
+.unit-image {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin-bottom: 32px;
+}
+
 /* Contact page */
 .contact-list {
   list-style: none;
