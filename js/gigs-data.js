@@ -43,7 +43,7 @@ var GIGS = [
     artists: [
       { role: "WWW X", names: "悪魔の沼 Akuma No Numa -108 BPM set- count down / DJ Mitsubishi / FELINE / Hue Ray / Minna-no-Kimochi / nano odorine / sabaotoha / Takumi Inamoto / YELLOWUHURU" },
       { role: "WWW X / VJ", names: "Kiyotaka Sumiyoshi" },
-      { role: "WWW", names: "Laraaji [NY] -108 rings set- count down / Kaoru Inoue / vq -Happy Circle- / Carpas Wiño Klint / COLA REN / 角銅真実 / djmerrychristmas -new year set-" },
+      { role: "WWW", names: "Laraaji [NY] -108 rings set- count down / Kaoru Inoue / vq -Happy Circle- (Carpas Wiño Klint + COLA REN + 角銅真実 with friends) / djmerrychristmas -new year set-" },
       { role: "WWWβ", names: "祝福の食品まつり a.k.a The Blessed foodman -音と水と光の楽園-" }
     ]
   },
