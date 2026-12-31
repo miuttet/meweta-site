@@ -35,7 +35,18 @@ var GIGS = [
     ]
   },
   { date: "2027-01-09", event: "TBA", venue: "MATSUMOTO", isTBA: true },
-  { date: "2026-12-31", event: "TBA", venue: "", isTBA: true },
+  {
+    date: "2026-12-31",
+    event: "WWW New Year Party 2026-27",
+    venue: "渋谷WWW",
+    time: "WWW X 21:00 - ??:?? / WWW・WWWβ 21:00 - 04:00",
+    artists: [
+      { role: "WWW X", names: "悪魔の沼 Akuma No Numa -108 BPM set- count down / DJ Mitsubishi / FELINE / Hue Ray / Minna-no-Kimochi / nano odorine / sabaotoha / Takumi Inamoto / YELLOWUHURU" },
+      { role: "WWW X / VJ", names: "Kiyotaka Sumiyoshi" },
+      { role: "WWW", names: "Laraaji [NY] -108 rings set- count down / Kaoru Inoue / vq -Happy Circle- / Carpas Wiño Klint / COLA REN / 角銅真実 / djmerrychristmas -new year set-" },
+      { role: "WWWβ", names: "祝福の食品まつり a.k.a The Blessed foodman -音と水と光の楽園-" }
+    ]
+  },
   {
     date: "2026-12-27",
     event: "Y.E.P",
