@@ -34,6 +34,7 @@ var GIGS = [
       { role: "DJ", names: "142clawz (hirihiri + lilbesh ramko) / pìccolo × mionn / 雪まつり (meweta + 死没 + Telematic Visions) / HAPPYGROOV vs ボルト中学校 (144p + 嘘の名前 × パソコン教室 + rnihqru) / もたらしsazyの書 (ドラキーちゃん + ric3show3r × sazy + 叡智の書) / インセルボーイズ (神品密売サービス + ドラゴン + 石渡康汰 + らいあん) / spine bolt (dj final boss vs silver sword and HERO)" }
     ]
   },
+  { date: "2027-01-10", event: "TBA", venue: "KYOTO", isTBA: true },
   {
     date: "2027-01-09",
     event: "yanari & 四不象",
